@@ -1,0 +1,36 @@
+# Joydip Dey
+
+> UI/UX designer, full-stack developer, teacher and leader of Team NexaForge in Kharagpur, West Bengal, India. Available for jobs, data entry roles and freelance projects.
+
+## Services
+- UI/UX design: User flows, wireframes, high-fidelity screens and clickable prototypes for websites and mobile apps.
+- Full-stack development: Responsive websites and web apps with sign-in, databases and dashboards, taken from design to deployment.
+- Teaching: School subjects, computer science, UI/UX and basic computer courses, explained step by step.
+- Data entry and office work: Accurate data entry, organised spreadsheets, documents and presentations.
+
+## Facts
+- Studying BCA (Bachelor of Computer Applications) at Midnapore City College
+- UI/UX and graphics design training, DESUN Academy (2025)
+- 35+ online hackathons, 40+ professional presentations
+- 4+ years of teaching: all subjects for classes 1-10, Computer Science and Computer Application for classes 11-12, UI/UX and basic computer courses
+- Skills: Figma, Adobe XD, Framer, Photoshop, Illustrator, Canva, HTML, CSS, JavaScript, React, Next.js, Node.js, Supabase, SQL, MongoDB, Firebase, Python, C, Kotlin
+
+## Projects
+- [PolarOps](https://polarops-eight.vercel.app/): Polar expedition logistics and asset management. One workspace for running expeditions: cargo, inventory, personnel, movements, emergency incidents and reports, with each organisation’s data kept separate by row-level security. It includes an AI assistant with voice input, email OTP sign-in, and English, Hindi and Bengali. [Source](https://github.com/joydipdey01/polarops)
+- [LaunchProof](https://launchproof-tawny.vercel.app/): Pre-launch validation and early-access marketplace. Lets founders test demand before they launch. Buyers pre-book products, sellers track each order through to delivery, and an admin panel moderates listings and reports. AI reviews listings for safety and advises founders. Built under Team NexaForge. [Source](https://github.com/joydipdey01/launchproof)
+- [WeighCert R76](https://weighcert.vercel.app/): OIML R 76-1 test reports for weighing instruments. Turns test readings for non-automatic weighing instruments into checked pass or fail reports, with a reviewer approval flow and downloadable PDFs in English, Hindi and Bengali. A built-in assistant answers questions about the procedure. [Source](https://github.com/joydipdey01/weighcert)
+- [AgroPulse Precision](https://agropulse-e79x.vercel.app/): AI-powered precision farming platform. A voice-enabled AI agronomist that works fully in English, Bengali and Hindi. Built for The Bio-Economy Hackathon 2026. [Source](https://github.com/joydipdey01/agropulse)
+- [ResumeCraft](https://resumecraft-neon.vercel.app/): Job-ready resumes in under two minutes. A resume and CV builder with photo and no-photo modes and clean, professional layouts, so anyone can produce a job-ready document fast. [Source](https://github.com/joydipdey01/resumecraft)
+- [ZeroWasteBite](https://zerowastebite-eight.vercel.app/): Surplus food is donated free to NGOs or sold at a low price to budget buyers, with a live best-before timer. [Source](https://github.com/joydipdey01/zerowastebite)
+- [ANTIFORGE](https://github.com/joydipdey01/antiforge): Skills ecosystem for Google Antigravity. 47 original, validated skills that help the Antigravity coding agent plan, debug, design and ship carefully. Comes with an installer, validator, registry and tests.
+- [PixelForge](https://github.com/joydipdey01/PixelForge): A design upgrade skill for Claude. Takes a generic, template-looking interface, diagnoses what makes it feel that way, writes a short design brief and rebuilds it layer by layer without changing the product’s features.
+
+## Games
+- [Fenn Dash](https://joydipdey.vercel.app/downloads/Fenn-Dash.apk): endless-runner Android game by JoydipXTech
+
+## Links
+- [Portfolio](https://joydipdey.vercel.app/)
+- [Resume](https://joydipdey.vercel.app/assets/Joydip_Dey_Resume.pdf)
+- [GitHub](https://github.com/joydipdey01)
+- [LinkedIn](https://www.linkedin.com/in/joydip-dey02286543990)
+- Email: joydipdey047@gmail.com
